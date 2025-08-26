@@ -3,9 +3,9 @@ global cnx
 
 cnx = mysql.connector.connect(
     host="sql.freedb.tech",
-    user="freedb_food_chat_bot_user",
-    password="kwW4Ytz?rqNgFCq",
-    database="freedb_food_chat_bot",
+    user="freedb_food_bot_user",
+    password="SNJC*yR38!Q?dJg",
+    database="freedb_order_list",
     port = 3306            
 )
 def insert_order_item(order, order_id):
